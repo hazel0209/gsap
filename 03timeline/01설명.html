@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      div {
+        width: 100px;
+        height: 100px;
+        margin: 30px;
+      }
+      .box1 {
+        background-color: lightpink;
+      }
+      .box2 {
+        background-color: bisque;
+      }
+      .box3 {
+        background-color: lightblue;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box1"></div>
+    <div class="box2"></div>
+    <div class="box3"></div>
+    <script>
+      let t1 = gsap.timeline();
+      t1.to(".box1", {
+        x: 200,
+        duration: 1,
+      })
+        .to(".box2", {
+          x: 200,
+          duration: 1,
+        })
+        .to(".box3", { x: 200, duration: 1 });
+    </script>
+  </body>
+</html>
+<!--
+gsap.timeline()은 여러 애니메이션을 순서대로 또는 동시에 움직임을 제어할 수 있는 기능
+애니메이션을 시간 순서 또는 지연을 설정해서 순차적으로 움직임을 구현할 수 있음
+
+순서대로 실행
+let t1 = gsap.timeline //timeline을 변수에 담기
+t1.to("선택자",{})
+    .to("선택자",{}) 
+
+동시대로 실행(box1, box2가 동시에 실행)
+let t1 = gsap.timeline 
+t1.to("선택자", {}, 0) // 0초에 실행
+    .to("선택자", {}, 0.5) // 0.5초에 실행
+-->

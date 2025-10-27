@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      div {
+        width: 100px;
+        height: 100px;
+        margin: 30px;
+      }
+      .box1 {
+        background-color: lightpink;
+      }
+      .box2 {
+        background-color: bisque;
+      }
+      .box3 {
+        background-color: lightblue;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box1"></div>
+    <div class="box2"></div>
+    <div class="box3"></div>
+    <script>
+      let t1 = gsap.timeline();
+      t1.to(".box1", { x: 200, duration: 2 }, 0)
+        .to(".box2", { x: 200, y: 200, duration: 2 }, 0)
+        .to(".box3", { y: -200, duration: 2 }, 0);
+    </script>
+  </body>
+</html>
+<!--
+
+-->

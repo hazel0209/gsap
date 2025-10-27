@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+      integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      section {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 50px;
+      }
+      .box1 {
+        background-color: lightpink;
+      }
+      .box2 {
+        background-color: bisque;
+      }
+      .box3 {
+        background-color: lightblue;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <section class="box1">section01</section>
+      <section class="box2">section02</section>
+      <section class="box3">section03</section>
+    </div>
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      gsap.to(".box2", {
+        scrollTrigger: {
+          trigger: ".box2",
+          start: "top top",
+          end: "+=500 top", // 시작지점에서 500픽셀만큼 떨어진 지점
+          pin: true, // 고정, start가 시작하는 시점에서부터 end가 위치한 지점까지 화면을 고정시킴
+          markers: true,
+        },
+      });
+    </script>
+  </body>
+</html>

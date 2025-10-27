@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <style>
+      .box {
+        width: 100px;
+        height: 100px;
+        background-color: turquoise;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+    <script>
+      gsap.to(".box", {
+        x: 200,
+        rotation: 360,
+        scale: 2,
+        duration: 5,
+      });
+    </script>
+  </body>
+</html>
+<!--
+웹에서 부드럽고 성능 좋은 애니메이션을 만들어주는 자바스크립트 라이브러리
+- 빠르고 부드러운 애니메이션을 지원
+- 코드가 간결하고 직관적
+- 다양한 브라우저와 호환
+
+gsap.to() :: 현재 상태에서 설정한 값으로 애니메이션이 실행(도착점 설정)
+gsap.from() :: 설정한 시작값에서 현재 스타일로 애니메이션이 자연스럽게 실행(출발점 설정)
+gsap.fromto() :: 시작값부터 끝값까지 지정하여 애니메이션 실행(도착점, 출발점 모두 설정)
+
+<ease 종류>
+    elastic : 튕기는 효과
+    bounce : 튕기는 효과
+    slow : 천천히 시작
+
+    .out : 빠르게 시작하고 천천히 끝
+    .in : 천천히 시작하고 빠르게 끝
+    .inOut : 천천히 시작하고 천천히 끝남
+
+    elastic.out
+    bounce.out 등의 형태로 조합
+-->

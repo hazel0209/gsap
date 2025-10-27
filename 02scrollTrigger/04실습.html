@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+      integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <style>
+      body {
+        height: 2000px;
+        background-color: #000;
+        color: #fff;
+        text-align: center;
+      }
+
+      .title {
+        margin-top: 200px;
+        font-size: 2.5rem;
+        font-weight: bold;
+      }
+      .short {
+        margin: 200px 0px;
+      }
+      .intro {
+        background-color: #fff;
+        color: #000;
+        border-radius: 10px;
+        width: 80%;
+        margin: 0px auto;
+        padding: 20px 40px;
+        box-sizing: border-box;
+        text-align: left;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="title">숏폼을 가장 잘 알고<br />가장 잘 실행합니다</div>
+    <div class="short">
+      <img src="https://shortt.kr/asset/img/main/s1_trophy.png" />
+    </div>
+    <section class="intro">
+      <h2>마침내 다가온 숏폼의 시대</h2>
+      <p>
+        숏폼을 가장 잘 알고 가장 잘 실행합니다<br />오직 숏폼 마케팅만을
+        치열하게 고민해왔기 때문입니다
+      </p>
+    </section>
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      gsap.from(".title", {
+        y: 100,
+        opacity: 0,
+        duration: 2,
+        ease: "back.out",
+        // scrollTrigger: {
+        //   trigger: ".title",
+        //   start: "top 60%",
+        //   end: "bottom top",
+        //   //   markers: true,
+        // },
+      });
+      gsap.from(".short", {
+        y: 100,
+        opacity: 0,
+        duration: 2,
+        delay: 1,
+        ease: "bounce.out",
+        // scrollTrigger: {
+        //   trigger: ".short",
+        //   start: "top 60%",
+        //   end: "bottom top",
+        //   //   markers: true,
+        // },
+      });
+      gsap.from(".intro", {
+        x: -200,
+        opacity: 0,
+        duration: 1,
+        ease: "power1.out",
+        scrollTrigger: {
+          trigger: ".intro",
+          start: "top 70%",
+          end: "bottom top",
+          //   markers: true,
+        },
+      });
+    </script>
+  </body>
+</html>

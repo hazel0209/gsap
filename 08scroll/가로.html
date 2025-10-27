@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery-simplyscroll/2.1.1/jquery.simplyscroll.min.js"
+      integrity="sha512-i8BU+cmsrlyKOPFSCdO4x4wHXvjg6YIXy6K/PsPL0/3F89ccSgk06wDBP5FTyiGDzVNADQhal1dA1DHH2JB0Rw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      .simply-scroll-clip {
+        width: 100%;
+        overflow: hidden;
+      }
+      ul {
+        list-style: none;
+      }
+      .list2 {
+        margin-top: 150px;
+      }
+      .list,
+      .list2 {
+        display: flex;
+      }
+      .list li,
+      .list2 li {
+        width: 200px;
+        height: 150px;
+        flex-shrink: 0;
+      }
+      li img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <ul class="list">
+        <li><img src="img/img2.jpg" /></li>
+        <li><img src="img/img3.jpg" /></li>
+        <li><img src="img/img5.jpg" /></li>
+        <li><img src="img/img6.jpg" /></li>
+        <li><img src="img/img_5terre.jpg" /></li>
+        <li><img src="img/img_manarola.jpg" /></li>
+        <li><img src="img/img_monterosso.jpg" /></li>
+        <li><img src="img/img_vernazza.jpg" /></li>
+      </ul>
+    </section>
+    <section>
+      <ul class="list2">
+        <li><img src="img/img2.jpg" /></li>
+        <li><img src="img/img3.jpg" /></li>
+        <li><img src="img/img5.jpg" /></li>
+        <li><img src="img/img6.jpg" /></li>
+        <li><img src="img/img_5terre.jpg" /></li>
+        <li><img src="img/img_manarola.jpg" /></li>
+        <li><img src="img/img_monterosso.jpg" /></li>
+        <li><img src="img/img_vernazza.jpg" /></li>
+      </ul>
+    </section>
+    <script>
+      $(function () {
+        $(".list").simplyScroll({
+          //대소문자 구분에 주의
+          orientation: "horizontal", //움직이는 방향을 가로세로 지정할 수 있음
+          // horizontal / vertical
+          speed: 2, //움직이는 속도
+          pauseOnHover: false, //마우스 호버링에 움직임이 멈추지 않도록 함
+          pauseOnTouch: false, //마우스 클릭에 움직임이 멈추지 않도록 함
+          direction: "backwards", //움직이는 방향을 반대 방향으로 함
+        });
+      });
+
+      $(function () {
+        $(".list2").simplyScroll({
+          speed: 2,
+          pauseOnHover: false,
+          pauseOnTouch: false,
+        });
+      });
+    </script>
+  </body>
+</html>

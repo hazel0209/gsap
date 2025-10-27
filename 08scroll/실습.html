@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery-simplyscroll/2.1.1/jquery.simplyscroll.min.js"
+      integrity="sha512-i8BU+cmsrlyKOPFSCdO4x4wHXvjg6YIXy6K/PsPL0/3F89ccSgk06wDBP5FTyiGDzVNADQhal1dA1DHH2JB0Rw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+
+      ul {
+        list-style: none;
+      }
+      /* .list2 {
+        margin-top: 150px;
+      } */
+      .wrap {
+        margin: 100px auto;
+        background-color: rgb(114, 219, 184);
+
+        width: 800px;
+        height: 500px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        overflow: hidden;
+        padding: 70px;
+        box-sizing: border-box;
+      }
+      .simply-scroll-clip {
+        width: 150px;
+        height: 400px;
+        overflow: hidden;
+      }
+      .txt {
+        width: 220px;
+        color: #345345;
+      }
+      .txt span {
+        color: #fff;
+      }
+      .lists {
+        display: flex;
+        gap: 40px;
+      }
+      .lists ul {
+        width: 150px;
+        /* height: 200px;
+        overflow: hidden; */
+      }
+      .list1,
+      .list2 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .list1 li,
+      .list2 li {
+        width: 150px;
+        height: 200px;
+        flex-shrink: 0;
+      }
+      li img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="txt">
+        <h2>건강과 행복을 위한<span>새로운 여정의 시작</span></h2>
+      </div>
+      <div class="lists">
+        <ul class="list1">
+          <li><img src="img/img2.jpg" /></li>
+          <li><img src="img/img3.jpg" /></li>
+          <li><img src="img/img5.jpg" /></li>
+          <li><img src="img/img6.jpg" /></li>
+          <li><img src="img/img_5terre.jpg" /></li>
+          <li><img src="img/img_manarola.jpg" /></li>
+          <li><img src="img/img_monterosso.jpg" /></li>
+          <li><img src="img/img_vernazza.jpg" /></li>
+        </ul>
+        <ul class="list2">
+          <li><img src="img/img2.jpg" /></li>
+          <li><img src="img/img3.jpg" /></li>
+          <li><img src="img/img5.jpg" /></li>
+          <li><img src="img/img6.jpg" /></li>
+          <li><img src="img/img_5terre.jpg" /></li>
+          <li><img src="img/img_manarola.jpg" /></li>
+          <li><img src="img/img_monterosso.jpg" /></li>
+          <li><img src="img/img_vernazza.jpg" /></li>
+        </ul>
+      </div>
+    </div>
+    <script>
+      $(function () {
+        $(".list1").simplyScroll({
+          orientation: "vertical",
+          speed: 1,
+          pauseOnHover: false,
+          pauseOnTouch: false,
+          direction: "backwards",
+        });
+        $(".list2").simplyScroll({
+          orientation: "vertical",
+          speed: 1,
+          pauseOnHover: false,
+          pauseOnTouch: false,
+        });
+      });
+    </script>
+  </body>
+</html>

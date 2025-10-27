@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+      integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+  </head>
+  <body>
+    <div id="visual">
+      <img src="img/img6.jpg" />
+      <h2>건강에 대한 새로운 시각, <span>F&B 비즈니스</span></h2>
+    </div>
+    <section class="con01">
+      <div class="imgBox">
+        <img src="img/122807947wmxz.jpg" alt="" />
+      </div>
+      <ul>
+        <li>바다에서 온 건강</li>
+        <li>자연에서 온 건강</li>
+        <li>활력을 주는 건강</li>
+        <li>매일 마시는 건강</li>
+      </ul>
+    </section>
+    <section class="con02">
+      <div class="textBox">
+        <h2>요리 초보 가이드</h2>
+        <p>요리 초보라면? 이것부터 보세요</p>
+      </div>
+      <ul>
+        <li><img src="img/122807947wmxz.jpg" /></li>
+        <li><img src="img/143484265gqnl.jpg" /></li>
+        <li><img src="img/153833541fseo.jpg" /></li>
+        <li><img src="img/154187882vjzy.jpg" /></li>
+        <li><img src="img/156589176roxn.jpg" /></li>
+        <li><img src="img/164393262axve.jpg" /></li>
+        <li><img src="img/165922472eupo.jpg" /></li>
+      </ul>
+    </section>
+    <section class="con03">
+      <div class="textBox">
+        <h2>
+          청우는 언제나<br />
+          고객의 신뢰를 최우선으로 여깁니다.
+        </h2>
+        <p>
+          여러분의 성원에 제품으로 보답할 수 있는 청우식품이 되도록
+          노력하겠습니다.
+        </p>
+      </div>
+      <div class="slider">
+        <ul class="leftSl">
+          <li>꿈과 사랑, 행복을 위한 최고의 제품을 공급한다.</li>
+          <li>직원 상호 신뢰를 바탕으로 생활문화 기업을 창조한다.</li>
+          <li>협력사와의 거래는 공정하고 투명하게 실시한다.</li>
+          <li>시장 변화에 적극적으로 대응하여 경쟁력 강화에 주력한다.</li>
+        </ul>
+        <ul class="rightSl">
+          <li>우리는 고객의 꿈, 사랑, 행복을 추구한다.</li>
+          <li>
+            우리는 건전한 직장문화를 창립하고, 상호 믿음으로 회사와 개인의
+            발전을 도모한다.
+          </li>
+          <li>
+            우리는 혁신을 통해 이익을 창출하고, 기업의 경쟁력 확보를 위해
+            노력한다.
+          </li>
+          <li>
+            우리는 윤리경영을 지속적인 경영 목표로 설정하여 사회에 대한 책임을
+            다한다.
+          </li>
+        </ul>
+      </div>
+    </section>
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      //   let list = document.querySelectorAll(".con02 li");
+      let list = gsap.utils.toArray(".con02 li");
+
+      gsap.to(list, {
+        xPercent: -400, //x축으로 왼쪽 방향 400%만큼 이동
+        scrollTrigger: {
+          trigger: ".con02",
+          start: "top top",
+          end: "+=2000",
+          scrub: 2,
+          pin: true,
+          // markers: true,
+        },
+      });
+
+      gsap
+        .timeline({
+          scrollTrigger: {
+            trigger: "#visual",
+            start: "bottom top",
+            end: "bottom top",
+            scrub: 2,
+            pin: true,
+            // markers: true,
+          },
+        })
+        .to("#visual img", { scale: 0.8, opacity: 0.6, borderRadius: "8vw" }, 0)
+        .to(
+          "#visual h2",
+          {
+            scale: 1.2,
+            opacity: 1,
+          },
+          0
+        );
+
+      gsap
+        .timeline({
+          scrollTrigger: {
+            trigger: ".con01",
+            start: "30% bottom",
+            end: "50% top",
+            scrub: 2,
+            // pin: true,
+            // markers: true,
+          },
+        })
+        .to(".con01 .imgBox", { width: "40%" })
+        .to(".con01 li", {
+          transform: "translateX(0)",
+          opacity: 1,
+        });
+
+      let leftSl = document.querySelectorAll(".leftSl li");
+      let rightSl = document.querySelectorAll(".rightSl li");
+
+      gsap.to(leftSl, {
+        yPercent: -300,
+        scrollTrigger: {
+          trigger: ".con03",
+          start: "top top",
+          end: "bottom bottom",
+          scrub: 10,
+          pin: true,
+          // markers: true,
+        },
+      });
+      gsap.to(rightSl, {
+        yPercent: 300,
+        scrollTrigger: {
+          trigger: ".con03",
+          start: "top top",
+          end: "bottom bottom",
+          scrub: 10,
+          pin: true,
+          // markers: true,
+        },
+      });
+    </script>
+  </body>
+</html>

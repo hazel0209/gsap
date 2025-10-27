@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+      integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      body {
+        height: 3000px;
+      }
+      .con01 {
+        width: 100%;
+        height: 100vh;
+        position: relative;
+      }
+      .con01 video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .con01 .title {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        color: #fff;
+        font-size: 80px;
+        text-align: center;
+      }
+      h2 {
+        font-family: "Imperial Script";
+        font-weight: 400;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="con01">
+      <!-- <video src="vid.mp4" autoplay muted loop></video> -->
+      <video autoplay muted loop>
+        <source src="vid.mp4" />
+      </video>
+      <div class="title">
+        <h2>Creative<br />Digital Design</h2>
+      </div>
+    </section>
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      gsap.fromTo(
+        ".con01 video",
+        {
+          "clip-path": "inset(50% 50% 50% 50% round 30%)",
+        },
+        {
+          "clip-path": "inset(0% 0% 0% 0% round 0%)",
+          duration: 2,
+          ease: "power3.out",
+        }
+      );
+    </script>
+  </body>
+</html>

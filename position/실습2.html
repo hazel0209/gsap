@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      body {
+        background-color: #000;
+      }
+
+      section {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-radius: 50px 50px 0px 0px;
+        position: sticky;
+        padding: 50px;
+        box-sizing: border-box;
+        top: 0px;
+      }
+      h3 {
+        font-size: 6vw;
+        line-height: 0.9;
+        margin-bottom: 40px;
+      }
+      p {
+        margin-bottom: 20px;
+      }
+      ul {
+        margin-left: 16px;
+      }
+      li {
+        margin: 12px 0px;
+      }
+
+      .con01 {
+        background-color: palevioletred;
+        color: #fff;
+      }
+      .con02 {
+        background-color: palegoldenrod;
+      }
+      .con03 {
+        background-color: palegreen;
+      }
+      .con04 {
+        background-color: paleturquoise;
+      }
+      .txt {
+        width: 50%;
+        height: 100vh;
+        align-content: center;
+        padding-left: 4%;
+        border-left: 1px solid #ffffff50;
+      }
+      .imgBox {
+        width: 40%;
+        height: 40vh;
+      }
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 40px 40px 0px 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div id="container">
+        <section class="con01">
+          <div class="imgBox"><img src="img/153833541fseo.jpg" alt="" /></div>
+          <div class="txt">
+            <h3>Daebang Undustry</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam
+              vitae, illo explicabo et quis ipsa perspiciatis esse eveniet
+              corporis cumque ipsum officia deserunt iusto magni natus voluptate
+              perferendis. Commodi, deserunt?
+            </p>
+            <p>
+              Box구조와 전체적 레이아웃 제작에 대한 이해 및 실력향상을 위해 국내
+              기업사이트 중 트렌드에 맞고 인터랙션 구현이 화려하며 비주얼적으로
+              탁월한 웹사이트를 선정하여 Clone Coding으로 퍼블리식 실력을 키우기
+              위해 노력하였습니다.
+            </p>
+            <ul>
+              <li>HTML CSS MarkUp</li>
+              <li>jQuery JavaScript</li>
+              <li>PC Web</li>
+            </ul>
+          </div>
+        </section>
+        <section class="con02">
+          <div class="imgBox"><img src="img/154187882vjzy.jpg" alt="" /></div>
+          <div class="txt">
+            <h3>Daebang Undustry</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam
+              vitae, illo explicabo et quis ipsa perspiciatis esse eveniet
+              corporis cumque ipsum officia deserunt iusto magni natus voluptate
+              perferendis. Commodi, deserunt?
+            </p>
+            <p>
+              Box구조와 전체적 레이아웃 제작에 대한 이해 및 실력향상을 위해 국내
+              기업사이트 중 트렌드에 맞고 인터랙션 구현이 화려하며 비주얼적으로
+              탁월한 웹사이트를 선정하여 Clone Coding으로 퍼블리식 실력을 키우기
+              위해 노력하였습니다.
+            </p>
+            <ul>
+              <li>HTML CSS MarkUp</li>
+              <li>jQuery JavaScript</li>
+              <li>PC Web</li>
+            </ul>
+          </div>
+        </section>
+        <section class="con03">
+          <div class="imgBox"><img src="img/156589176roxn.jpg" alt="" /></div>
+          <div class="txt">
+            <h3>Daebang Undustry</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam
+              vitae, illo explicabo et quis ipsa perspiciatis esse eveniet
+              corporis cumque ipsum officia deserunt iusto magni natus voluptate
+              perferendis. Commodi, deserunt?
+            </p>
+            <p>
+              Box구조와 전체적 레이아웃 제작에 대한 이해 및 실력향상을 위해 국내
+              기업사이트 중 트렌드에 맞고 인터랙션 구현이 화려하며 비주얼적으로
+              탁월한 웹사이트를 선정하여 Clone Coding으로 퍼블리식 실력을 키우기
+              위해 노력하였습니다.
+            </p>
+            <ul>
+              <li>HTML CSS MarkUp</li>
+              <li>jQuery JavaScript</li>
+              <li>PC Web</li>
+            </ul>
+          </div>
+        </section>
+        <section class="con04">
+          <div class="imgBox"><img src="img/164393262axve.jpg" alt="" /></div>
+          <div class="txt">
+            <h3>Daebang Undustry</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam
+              vitae, illo explicabo et quis ipsa perspiciatis esse eveniet
+              corporis cumque ipsum officia deserunt iusto magni natus voluptate
+              perferendis. Commodi, deserunt?
+            </p>
+            <p>
+              Box구조와 전체적 레이아웃 제작에 대한 이해 및 실력향상을 위해 국내
+              기업사이트 중 트렌드에 맞고 인터랙션 구현이 화려하며 비주얼적으로
+              탁월한 웹사이트를 선정하여 Clone Coding으로 퍼블리식 실력을 키우기
+              위해 노력하였습니다.
+            </p>
+            <ul>
+              <li>HTML CSS MarkUp</li>
+              <li>jQuery JavaScript</li>
+              <li>PC Web</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+    <script>
+      //   gsap.registerPlugin(ScrollTrigger);
+
+      //   gsap.timeline({
+      //     scrollTrigger: {
+      //       trigger: ".con01",
+      //       start: "top top",
+      //       //   pin: true,
+      //       //   scrub: 2,
+      //       markers: true,
+      //     },
+      //   });
+    </script>
+  </body>
+</html>
